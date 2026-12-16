@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Crispy Medu Vada Sambar (3 Pcs)">
+  <defs>
+    <linearGradient id="bg-48" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1820"/>
+      <stop offset="100%" stop-color="#382513"/>
+    </linearGradient>
+    <radialGradient id="spot-48" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#1a1820" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-48)"/>
+  <rect width="800" height="600" fill="url(#spot-48)"/>
+  <circle cx="400" cy="295" r="190" fill="none" stroke="#fbbf24" stroke-opacity="0.16" stroke-width="1.5"/>
+  <g transform="translate(-1, 18)">
+    
+        <ellipse cx="400" cy="315" rx="170" ry="90" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/>
+        <polygon points="245,320 520,255 545,325" fill="#d97706" stroke="#92400e" stroke-width="3"/>
+        <circle cx="455" cy="335" r="26" fill="#ea580c" stroke="#f8fafc" stroke-width="2"/>
+        <circle cx="385" cy="348" r="22" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+      
+  </g>
+  <text x="36" y="562" fill="#fbbf24" fill-opacity="0.72" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="16" font-weight="600">South Indian &amp; Dosa · #48</text>
+</svg>

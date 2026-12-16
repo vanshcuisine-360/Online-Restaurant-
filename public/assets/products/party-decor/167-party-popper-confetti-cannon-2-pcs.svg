@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Party Popper Confetti Cannon (2 Pcs)">
+  <defs>
+    <linearGradient id="bg-167" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111a3a"/>
+      <stop offset="100%" stop-color="#2d1c42"/>
+    </linearGradient>
+    <radialGradient id="spot-167" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#111a3a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-167)"/>
+  <rect width="800" height="600" fill="url(#spot-167)"/>
+  <circle cx="400" cy="295" r="190" fill="none" stroke="#fbbf24" stroke-opacity="0.16" stroke-width="1.5"/>
+  <g transform="translate(-3, 18)">
+    
+          <polygon points="315,380 375,395 435,235 345,210" fill="#d97706" stroke="#fde68a" stroke-width="3"/>
+          <circle cx="455" cy="185" r="10" fill="#38bdf8"/>
+          <circle cx="495" cy="215" r="12" fill="#f43f5e"/>
+          <polygon points="415,170 432,162 426,184" fill="#fbbf24"/>
+          <polygon points="485,155 502,168 482,175" fill="#4ade80"/>
+        
+  </g>
+  <text x="36" y="562" fill="#fbbf24" fill-opacity="0.72" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="16" font-weight="600">Full Birthday Saman &amp; Decor · #167</text>
+</svg>

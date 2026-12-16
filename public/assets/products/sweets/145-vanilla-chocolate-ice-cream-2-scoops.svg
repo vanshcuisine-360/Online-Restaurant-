@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Vanilla / Chocolate Ice Cream (2 Scoops)">
+  <defs>
+    <linearGradient id="bg-145" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d1629"/>
+      <stop offset="100%" stop-color="#3d2219"/>
+    </linearGradient>
+    <radialGradient id="spot-145" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#1d1629" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-145)"/>
+  <rect width="800" height="600" fill="url(#spot-145)"/>
+  <circle cx="400" cy="295" r="190" fill="none" stroke="#fbbf24" stroke-opacity="0.16" stroke-width="1.5"/>
+  <g transform="translate(-3, 18)">
+    
+          <polygon points="360,305 440,305 400,410" fill="#d97706" stroke="#fde68a" stroke-width="2"/>
+          <circle cx="380" cy="272" r="34" fill="#fef3c7"/>
+          <circle cx="422" cy="272" r="34" fill="#5c2d16"/>
+          <circle cx="400" cy="236" r="34" fill="#fbbf24"/>
+        
+  </g>
+  <text x="36" y="562" fill="#fbbf24" fill-opacity="0.72" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="16" font-weight="600">Hot Indian Sweets · #145</text>
+</svg>

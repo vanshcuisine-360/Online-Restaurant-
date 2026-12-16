@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Sparkle Candle, Magic Relighting Candles &amp; K">
+  <defs>
+    <linearGradient id="bg-166" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#151934"/>
+      <stop offset="100%" stop-color="#2c1e3b"/>
+    </linearGradient>
+    <radialGradient id="spot-166" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#151934" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-166)"/>
+  <rect width="800" height="600" fill="url(#spot-166)"/>
+  <circle cx="400" cy="295" r="190" fill="none" stroke="#fbbf24" stroke-opacity="0.16" stroke-width="1.5"/>
+  <g transform="translate(-4, 18)">
+    
+          <rect x="345" y="220" width="24" height="165" rx="6" fill="#fbbf24" stroke="#f59e0b" stroke-width="2"/>
+          <rect x="392" y="190" width="28" height="195" rx="6" fill="#f59e0b" stroke="#fde68a" stroke-width="2"/>
+          <rect x="444" y="230" width="24" height="155" rx="6" fill="#e11d48" stroke="#fda4af" stroke-width="2"/>
+          <ellipse cx="357" cy="200" rx="8" ry="16" fill="#fde047"/>
+          <ellipse cx="406" cy="166" rx="10" ry="20" fill="#fef08a"/>
+          <ellipse cx="456" cy="210" rx="8" ry="16" fill="#fde047"/>
+        
+  </g>
+  <text x="36" y="562" fill="#fbbf24" fill-opacity="0.72" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="16" font-weight="600">Full Birthday Saman &amp; Decor · #166</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Cadbury Dairy Milk Silk Roast Almond (143g)">
+  <defs>
+    <linearGradient id="bg-160" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b1438"/>
+      <stop offset="100%" stop-color="#3b1d5e"/>
+    </linearGradient>
+    <radialGradient id="spot-160" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#1b1438" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-160)"/>
+  <rect width="800" height="600" fill="url(#spot-160)"/>
+  <circle cx="400" cy="295" r="190" fill="none" stroke="#fbbf24" stroke-opacity="0.16" stroke-width="1.5"/>
+  <g transform="translate(1, 18)">
+    
+        <rect x="250" y="205" width="300" height="185" rx="18" fill="#4c1d95" stroke="#fbbf24" stroke-width="3"/>
+        <rect x="275" y="230" width="76" height="62" rx="8" fill="#5c2d16" stroke="#a16207" stroke-width="2"/>
+        <rect x="362" y="230" width="76" height="62" rx="8" fill="#6b3419" stroke="#a16207" stroke-width="2"/>
+        <rect x="449" y="230" width="76" height="62" rx="8" fill="#5c2d16" stroke="#a16207" stroke-width="2"/>
+        <rect x="275" y="304" width="76" height="62" rx="8" fill="#6b3419" stroke="#a16207" stroke-width="2"/>
+        <rect x="362" y="304" width="76" height="62" rx="8" fill="#5c2d16" stroke="#a16207" stroke-width="2"/>
+        <rect x="449" y="304" width="76" height="62" rx="8" fill="#6b3419" stroke="#a16207" stroke-width="2"/>
+      
+  </g>
+  <text x="36" y="562" fill="#fbbf24" fill-opacity="0.72" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="16" font-weight="600">Dairy Milk &amp; Chocolates · #160</text>
+</svg>

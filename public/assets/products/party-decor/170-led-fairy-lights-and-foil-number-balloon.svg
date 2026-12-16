@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="LED Fairy Lights &amp; Foil Number Balloon">
+  <defs>
+    <linearGradient id="bg-170" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1b38"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="spot-170" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#0f1b38" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-170)"/>
+  <rect width="800" height="600" fill="url(#spot-170)"/>
+  <circle cx="400" cy="295" r="190" fill="none" stroke="#f59e0b" stroke-opacity="0.16" stroke-width="1.5"/>
+  <g transform="translate(0, 18)">
+    
+        <ellipse cx="325" cy="255" rx="52" ry="66" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2"/>
+        <ellipse cx="415" cy="230" rx="56" ry="70" fill="#f59e0b" stroke="#fde68a" stroke-width="2"/>
+        <ellipse cx="485" cy="268" rx="46" ry="58" fill="#e11d48" stroke="#fda4af" stroke-width="2"/>
+        <path d="M325 321 Q335 370 355 410 M415 300 Q410 365 405 415 M485 326 Q470 375 450 412" stroke="#cbd5e1" stroke-width="2" fill="none"/>
+        <polygon points="240,185 254,195 244,208" fill="#fbbf24"/>
+        <polygon points="555,195 570,182 566,204" fill="#38bdf8"/>
+      
+  </g>
+  <text x="36" y="562" fill="#fbbf24" fill-opacity="0.72" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="16" font-weight="600">Full Birthday Saman &amp; Decor · #170</text>
+</svg>

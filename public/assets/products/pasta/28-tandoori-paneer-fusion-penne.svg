@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Tandoori Paneer Fusion Penne">
+  <defs>
+    <linearGradient id="bg-28" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d1729"/>
+      <stop offset="100%" stop-color="#3b1b1b"/>
+    </linearGradient>
+    <radialGradient id="spot-28" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#1d1729" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-28)"/>
+  <rect width="800" height="600" fill="url(#spot-28)"/>
+  <circle cx="400" cy="295" r="190" fill="none" stroke="#f59e0b" stroke-opacity="0.16" stroke-width="1.5"/>
+  <g transform="translate(1, 18)">
+    
+        <ellipse cx="400" cy="305" rx="155" ry="95" fill="#f8fafc" stroke="#cbd5e1" stroke-width="4"/>
+        <ellipse cx="400" cy="300" rx="120" ry="72" fill="#dc2626"/>
+        <path d="M325 290 Q365 260 405 290 T475 290" stroke="#fde047" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M335 318 Q380 288 425 318 T470 315" stroke="#fef08a" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <circle cx="400" cy="272" r="10" fill="#15803d"/>
+      
+  </g>
+  <text x="36" y="562" fill="#fbbf24" fill-opacity="0.72" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="16" font-weight="600">Italian Pasta · #28</text>
+</svg>

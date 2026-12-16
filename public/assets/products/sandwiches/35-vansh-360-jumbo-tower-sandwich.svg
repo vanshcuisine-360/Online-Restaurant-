@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Vansh 360 Jumbo Tower Sandwich">
+  <defs>
+    <linearGradient id="bg-35" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161b2e"/>
+      <stop offset="100%" stop-color="#322618"/>
+    </linearGradient>
+    <radialGradient id="spot-35" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#161b2e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-35)"/>
+  <rect width="800" height="600" fill="url(#spot-35)"/>
+  <circle cx="400" cy="295" r="190" fill="none" stroke="#fbbf24" stroke-opacity="0.16" stroke-width="1.5"/>
+  <g transform="translate(-3, 18)">
+    
+        <polygon points="270,355 480,355 340,210" fill="#f59e0b" stroke="#fef3c7" stroke-width="4"/>
+        <polygon points="325,330 535,330 395,185" fill="#d97706" stroke="#fde68a" stroke-width="4"/>
+        <line x1="335" y1="245" x2="430" y2="335" stroke="#78350f" stroke-width="5"/>
+        <line x1="365" y1="215" x2="465" y2="310" stroke="#78350f" stroke-width="5"/>
+      
+  </g>
+  <text x="36" y="562" fill="#fbbf24" fill-opacity="0.72" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="16" font-weight="600">Grilled Sandwiches · #35</text>
+</svg>
